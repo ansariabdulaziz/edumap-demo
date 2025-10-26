@@ -307,12 +307,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 👤 About the Developer
 
 **Abdul Aziz**
@@ -322,10 +316,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Location: Sukkur, Sindh, Pakistan
 
 ### Connect with Me
-- **Upwork**: [Your Upwork Profile]
-- **LinkedIn**: [Your LinkedIn]
-- **GitHub**: [Your GitHub]
-- **Email**: [Your Email]
+- **Upwork**: https://www.upwork.com/freelancers/~0194c1dc0c742db901
+- **LinkedIn**: https://www.linkedin.com/in/abdul-aziz-90296b164/
+- **GitHub**: https://github.com/ansariabdulaziz/
+- **Email**: azizansari.sukkur@gmail.com
 
 ---
 
@@ -344,7 +338,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For questions, issues, or feature requests:
 - Open an issue on GitHub
 - Contact via Upwork
-- Email: [your-email@example.com]
+- Email: azizansari.sukkur@gmail.com
 
 ---
 
