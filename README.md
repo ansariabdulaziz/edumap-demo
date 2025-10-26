@@ -6,7 +6,7 @@
 
 EduMap is an interactive GIS-based web application designed to visualize and analyze educational institutions across regions. Built with modern web technologies, it provides an intuitive interface for exploring schools, colleges, and universities with detailed information about facilities, demographics, and contact details.
 
-**Live Demo:** [Your deployment URL here]
+**Live Demo:** https://edumap-demo.vercel.app/
 
 **Portfolio Project by:** Abdul Aziz - React Developer & AI Lecturer
 
